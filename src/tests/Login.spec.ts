@@ -1,35 +1,35 @@
 import { test, expect } from "../fixtures/baseTest";
-//import { DataReader } from "@utils/dataReader";
 import { DataReader } from "@utils/dataReader";
-//import { logger } from "../utils/logger";
 import { logger } from "@utils/logger";
 
-// Global variable to store CSV data
-let csvData: any[] = [];
+let csvData: any[] = [];     // <-- declare here
 
-// Load CSV test data before test execution
-test.beforeAll(async () => {
+test.describe("Data Driven Login Tests", () => {
+
+  test.beforeAll(async () => {
     csvData = await DataReader.readCSV("loginData.csv");
     console.log("Loaded CSV Data:", csvData);
-});
+  });
 
-test("Valid Login Test - OrangeHRM (Using CSV data)", async ({ loginPage }) => {
+  test("Run login tests for all CSV rows", async ({ page, loginPage, dashboardPage }) => {
 
-    logger.info("Starting Valid Login Test (CSV Data)");
+    for (const row of csvData) {   // now CSV visible here
 
-    // Read first row of CSV
-    const username = csvData[0].username;
-    const password = csvData[0].password;
+      logger.info(`Executing login with: ${row.username}`);
 
-    logger.info(`Using credentials → Username: ${username}, Password: ${password}`);
+      await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+      await loginPage.login(row.username, row.password);
 
-    await loginPage.navigateTo("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
+      try {
+        await expect(page).toHaveURL(/dashboard/);
+        logger.info("Login successful");
+        await dashboardPage.logout();
+      } catch {
+        await expect(page.locator(".oxd-alert-content-text"))
+          .toHaveText("Invalid credentials");
+        logger.info("Invalid credentials validated");
+      }
+    }
+  });
 
-    await loginPage.login(username, password);
-
-    logger.info("Login submitted. Verifying dashboard URL...");
-
-    await expect(loginPage.getPage()).toHaveURL(/dashboard/);
-
-    logger.info("Valid Login Test completed successfully.");
 });

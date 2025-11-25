@@ -29,3 +29,62 @@
 2025-11-21 12:57:27 [INFO]: Clicking element: xpath=//button[@type='submit']
 2025-11-21 12:57:35 [INFO]: Login submitted. Verifying dashboard URL...
 2025-11-21 12:57:35 [INFO]: Valid Login Test completed successfully.
+2025-11-25 13:42:55 [INFO]: Starting Valid Login Test (CSV Data)
+2025-11-25 13:42:55 [INFO]: Using credentials → Username: Admin, Password: admin123
+2025-11-25 13:42:55 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-11-25 13:44:21 [INFO]: Starting Valid Login Test (CSV Data)
+2025-11-25 13:44:21 [INFO]: Using credentials → Username: Admin, Password: admin123
+2025-11-25 13:44:21 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-11-25 13:44:27 [INFO]: Performing login with user: Admin
+2025-11-25 13:44:27 [INFO]: Entering username: Admin
+2025-11-25 13:44:27 [INFO]: Typing "Admin" into: xpath=//input[@placeholder='Username']
+2025-11-25 13:44:28 [INFO]: Entering password: admin123
+2025-11-25 13:44:28 [INFO]: Typing "admin123" into: xpath=//input[@placeholder='Password']
+2025-11-25 13:44:28 [INFO]: Clicking Login button
+2025-11-25 13:44:28 [INFO]: Clicking element: xpath=//button[@type='submit']
+2025-11-25 13:44:28 [INFO]: Login submitted. Verifying dashboard URL...
+2025-11-25 13:44:30 [INFO]: Valid Login Test completed successfully.
+2025-11-25 13:46:01 [INFO]: Starting Valid Login Test (CSV Data)
+2025-11-25 13:46:01 [INFO]: Using credentials → Username: Admin, Password: admin123
+2025-11-25 13:46:01 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-11-25 13:46:24 [INFO]: Performing login with user: Admin
+2025-11-25 13:46:24 [INFO]: Entering username: Admin
+2025-11-25 13:46:24 [INFO]: Typing "Admin" into: xpath=//input[@placeholder='Username']
+2025-11-25 13:46:28 [INFO]: Entering password: admin123
+2025-11-25 13:46:28 [INFO]: Typing "admin123" into: xpath=//input[@placeholder='Password']
+2025-11-25 13:46:28 [INFO]: Clicking Login button
+2025-11-25 13:46:28 [INFO]: Clicking element: xpath=//button[@type='submit']
+2025-11-25 13:46:29 [INFO]: Login submitted. Verifying dashboard URL...
+2025-11-25 13:46:30 [INFO]: Valid Login Test completed successfully.
+2025-11-25 14:03:12 [INFO]: Starting Valid Login Test (CSV Data)
+2025-11-25 14:03:12 [INFO]: Using credentials → Username: Admin, Password: admin123
+2025-11-25 14:03:12 [INFO]: Navigating to URL: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-11-25 14:03:18 [INFO]: Performing login with user: Admin
+2025-11-25 14:03:18 [INFO]: Entering username: Admin
+2025-11-25 14:03:18 [INFO]: Typing "Admin" into: xpath=//input[@placeholder='Username']
+2025-11-25 14:03:19 [INFO]: Entering password: admin123
+2025-11-25 14:03:19 [INFO]: Typing "admin123" into: xpath=//input[@placeholder='Password']
+2025-11-25 14:03:19 [INFO]: Clicking Login button
+2025-11-25 14:03:19 [INFO]: Clicking element: xpath=//button[@type='submit']
+2025-11-25 14:03:20 [INFO]: Login submitted. Verifying dashboard URL...
+2025-11-25 14:03:20 [INFO]: Valid Login Test completed successfully.
+2025-11-25 14:34:46 [INFO]: Executing login with: Admin
+2025-11-25 14:34:51 [INFO]: Performing login with user: Admin
+2025-11-25 14:34:51 [INFO]: Entering username: Admin
+2025-11-25 14:34:51 [INFO]: Typing "Admin" into: xpath=//input[@placeholder='Username']
+2025-11-25 14:34:52 [INFO]: Entering password: admin123
+2025-11-25 14:34:52 [INFO]: Typing "admin123" into: xpath=//input[@placeholder='Password']
+2025-11-25 14:34:52 [INFO]: Clicking Login button
+2025-11-25 14:34:52 [INFO]: Clicking element: xpath=//button[@type='submit']
+2025-11-25 14:34:53 [INFO]: Login successful
+2025-11-25 14:34:53 [INFO]: Clicking element: .oxd-userdropdown-tab
+2025-11-25 14:34:54 [INFO]: Clicking element: text=Logout
+2025-11-25 14:34:56 [INFO]: Executing login with: wrongUser
+2025-11-25 14:34:56 [INFO]: Performing login with user: wrongUser
+2025-11-25 14:34:56 [INFO]: Entering username: wrongUser
+2025-11-25 14:34:56 [INFO]: Typing "wrongUser" into: xpath=//input[@placeholder='Username']
+2025-11-25 14:34:57 [INFO]: Entering password: wrongPass
+2025-11-25 14:34:57 [INFO]: Typing "wrongPass" into: xpath=//input[@placeholder='Password']
+2025-11-25 14:34:57 [INFO]: Clicking Login button
+2025-11-25 14:34:57 [INFO]: Clicking element: xpath=//button[@type='submit']
+2025-11-25 14:35:02 [INFO]: Invalid credentials validated
